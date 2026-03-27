@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-EasyPass/",
+    "build": "vite build --base=/fs128_html-css_nikita-shcherban/",
     "preview": "vite preview"
   },
   "devDependencies": {
